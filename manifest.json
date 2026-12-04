@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05.1",
+ "version": "2026-12-05.2",
  "schema": 1,
  "generated": "2026-12-05",
  "files": {
@@ -8,8 +8,8 @@
    "size": 8833437
   },
   "supply": {
-   "sha256": "56702aa60a0340a6ac6c7f55eb1ab1c451c9c092996332d8c1931fc467c37cfb",
-   "size": 2168317
+   "sha256": "fc58a55b5406267b113acdd3ab9bf9fa930f7f4dd344d3bef858d63abbfe02cb",
+   "size": 2169219
   },
   "rmp": {
    "sha256": "7ad9d7062238be9b2cb45b55114c8322ff24264e49b557193d3d324e15745ccc",
