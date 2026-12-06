@@ -1,14 +1,14 @@
 {
- "version": "2026-12-05.2",
+ "version": "2026-12-07.1",
  "schema": 1,
- "generated": "2026-12-05",
+ "generated": "2026-12-07",
  "files": {
   "drugs": {
-   "sha256": "886cf7cc42d5a9f943f052b95d3d75fe8bdd27758269216f40f3bc7cf3c51cab",
-   "size": 8833437
+   "sha256": "4f73496493cce2344e46ba8fd573cdaa26571095bcc1e664b52e87ded6de56d2",
+   "size": 8835307
   },
   "supply": {
-   "sha256": "fc58a55b5406267b113acdd3ab9bf9fa930f7f4dd344d3bef858d63abbfe02cb",
+   "sha256": "a58a56e152da7e3d26e03cb4712a62e5feef3872c8d9f315536f5587c5458b39",
    "size": 2169219
   },
   "rmp": {
@@ -16,7 +16,7 @@
    "size": 302098
   },
   "documents": {
-   "sha256": "e40a315d5a0ed8ec1cb4f0644514c13bb13c5143fcd508acac495f38c1924ddc",
+   "sha256": "ffc0a85302bd1241f083cea284b292b37a3a73e02e044efd500c2270a3805c8c",
    "size": 1873946
   },
   "packages": {
