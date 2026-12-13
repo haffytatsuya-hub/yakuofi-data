@@ -1,22 +1,22 @@
 {
- "version": "2026-12-07.1",
+ "version": "2026-12-14.1",
  "schema": 1,
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "files": {
   "drugs": {
-   "sha256": "4f73496493cce2344e46ba8fd573cdaa26571095bcc1e664b52e87ded6de56d2",
-   "size": 8835307
+   "sha256": "515e5ed863fa331440ac53ef27fad21e464151768df6d342dada8185c77d7767",
+   "size": 8836297
   },
   "supply": {
-   "sha256": "a58a56e152da7e3d26e03cb4712a62e5feef3872c8d9f315536f5587c5458b39",
-   "size": 2169219
+   "sha256": "629303494482e64047f80e3548b3227a28c6a99d6942e513a510f678ee364edd",
+   "size": 2173794
   },
   "rmp": {
-   "sha256": "7ad9d7062238be9b2cb45b55114c8322ff24264e49b557193d3d324e15745ccc",
-   "size": 302098
+   "sha256": "061d2f674a4fceae52b9423e7ee8c7b42b54d872aa8bf90a84b2d4cdfeab6dec",
+   "size": 300542
   },
   "documents": {
-   "sha256": "ffc0a85302bd1241f083cea284b292b37a3a73e02e044efd500c2270a3805c8c",
+   "sha256": "a8cdf8793faa8a6d6d5351d9f89bbad4f5f7e35b097eec66ad0062e884f93966",
    "size": 1873946
   },
   "packages": {
@@ -60,12 +60,16 @@
    "size": 999033
   },
   "news": {
-   "sha256": "a8c03abba2246967d52092d56942dcf9a8ffd6e327aa8d5946a264c7b7e8a4e0",
-   "size": 3038
+   "sha256": "1f11652f458989680e372d8051fe6ea32ba9107d7960fc5909547a76ff43d8f0",
+   "size": 7158
   },
   "imprints": {
    "sha256": "d8accc6f187aa1bf050340a7a880e9950d68b1d9854e0ce841c5d1f0ce1b22ff",
    "size": 303419
+  },
+  "kampo": {
+   "sha256": "f5a9a51ed8ee0e96afbf662fdb9c0a391323acc7bae94fbd12007ef1c8ec8b22",
+   "size": 9042
   }
  }
 }
