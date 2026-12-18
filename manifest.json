@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14.2",
+ "version": "2026-12-18.1",
  "schema": 1,
  "generated": "2026-12-14",
  "files": {
@@ -60,8 +60,8 @@
    "size": 999033
   },
   "news": {
-   "sha256": "1f11652f458989680e372d8051fe6ea32ba9107d7960fc5909547a76ff43d8f0",
-   "size": 7158
+   "sha256": "b517051af0370957fec3df8e7a255e680dfc751d8bd7481692f0c10f47a7161f",
+   "size": 8557
   },
   "imprints": {
    "sha256": "d8accc6f187aa1bf050340a7a880e9950d68b1d9854e0ce841c5d1f0ce1b22ff",
@@ -70,6 +70,10 @@
   "kampo": {
    "sha256": "f5a9a51ed8ee0e96afbf662fdb9c0a391323acc7bae94fbd12007ef1c8ec8b22",
    "size": 9042
+  },
+  "dosage": {
+   "sha256": "7dc8a29f6272f22769f8de6f5c2a10e107d05f8c3106c69e8d090577885c1b80",
+   "size": 2709991
   }
  }
 }
